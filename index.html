@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f1">
+  <title>Sunloop — SIP PV-T Rooftop Concept &amp; Simulator | Tech CodeX</title>
+  <meta name="description" content="Sunloop is a proposed rooftop photovoltaic–thermal system by Team Tech CodeX for the Social Innovation Program (SIP Lite). Explore the interactive concept simulator and the SIP research behind it.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sunloop — One rooftop. Two useful outputs.">
+  <meta property="og:description" content="An interactive concept simulator for a proposed rooftop PV-T system that makes electricity and hot water. A Social Innovation Program (SIP Lite) project by Tech CodeX.">
+  <meta property="og:site_name" content="Sunloop · Tech CodeX">
+  <meta property="og:image" content="assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sunloop — One rooftop. Two useful outputs.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sunloop — One rooftop. Two useful outputs.">
+  <meta name="twitter:description" content="Interactive concept simulator for a proposed rooftop PV-T system by Team Tech CodeX (SIP Lite).">
+  <meta name="twitter:image" content="assets/images/og-cover.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top bar -->
+  <header class="topbar" id="top">
+    <div class="top-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none"><path d="M3 15.6 12 8l9 7.6M5.7 14v5h12.6v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="5" r="2" fill="currentColor"/></svg>
+        </span>
+        <span><span class="brand-title">sunloop</span><span class="brand-sub">ROOFTOP ENERGY LAB</span></span>
+        <span class="sr-only">Back to top</span>
+      </a>
+
+      <nav class="topnav" aria-label="Page navigation">
+        <a href="#simulation">Simulator</a>
+        <a href="#how">How it works</a>
+        <a href="#status">Prototype status</a>
+        <a href="#story">SIP story</a>
+        <a href="#sdg">SDG 7</a>
+        <a href="#team">Team</a>
+      </nav>
+
+      <div class="top-actions">
+        <span class="prototype-tag">Concept · not built</span>
+        <a class="report-link" href="assets/docs/Tech_CodeX_FinalReport.pdf" target="_blank" rel="noopener">SIP report <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#simulation"><span>01</span> Simulator</a>
+        <a href="#how"><span>02</span> How it works</a>
+        <a href="#status"><span>03</span> Prototype status</a>
+        <a href="#story"><span>04</span> SIP story</a>
+        <a href="#sdg"><span>05</span> SDG 7</a>
+        <a href="#team"><span>06</span> Team</a>
+        <a class="mobile-report" href="assets/docs/Tech_CodeX_FinalReport.pdf" target="_blank" rel="noopener"><span>↗</span> Read the SIP report (PDF)</a>
+      </nav>
+      <p class="mobile-menu-note">Interactive concept model · physical prototype not built yet</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell" id="top-content">
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="main-title">
+        <div class="hero-copy">
+          <div class="eyebrow">Social Innovation Program (SIP Lite) · Team Tech CodeX</div>
+          <h1 id="main-title">One rooftop.<br><span class="hero-accent">Two useful outputs.</span></h1>
+          <p>Sunloop is a proposed photovoltaic–thermal (PV-T) collector that makes electricity and recovers heat for household hot water from the same roof. Explore the interactive simulator below — a software model of a <strong>hardware prototype we have not built yet</strong>.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#simulation">Explore the simulator <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="assets/docs/Tech_CodeX_FinalReport.pdf" target="_blank" rel="noopener">Read the SIP report <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-status" aria-label="Prototype status">
+          <div class="hero-status-head">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Concept stage · SIP Lite</span>
+          </div>
+          <h2>Where Sunloop is today</h2>
+          <ol class="stage-mini">
+            <li class="is-done"><span>✓</span> Empathise &amp; define</li>
+            <li class="is-done"><span>✓</span> Interactive concept simulator</li>
+            <li class="is-next"><span>→</span> Physical prototype build</li>
+          </ol>
+          <div class="hero-specs">
+            <div><strong>12 m²</strong><span>collector aperture</span></div>
+            <div><strong>150 L</strong><span>modeled tank</span></div>
+            <div><strong>SDG 7</strong><span>primary mapping</span></div>
+          </div>
+          <p class="hero-status-note">All values on this site are illustrative model outputs — not measured performance of a built device.</p>
+        </aside>
+      </section>
+
+      <!-- Simulator -->
+      <section class="sim-section" id="simulation" aria-labelledby="sim-title">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">01 / Interactive prototype</div>
+            <h2 id="sim-title">Sunloop PV–T Simulator</h2>
+            <p>Change sunlight, air temperature, loop flow and hot-water use to see how one collector responds in real time.</p>
+          </div>
+          <div class="hero-aside"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 11.5 12 6l7 5.5V19H5v-7.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 19v-5h5v5" stroke="currentColor" stroke-width="1.7"/></svg>Designed for residential rooftops</div>
+        </div>
+
+        <div class="workspace">
+          <!-- Inputs -->
+          <section class="card controls" aria-labelledby="controls-title">
+            <div class="section-kicker">01 / Inputs</div>
+            <h3 class="card-title" id="controls-title">Set the conditions</h3>
+            <p class="card-subtitle">Change a setting and watch the system respond.</p>
+            <div class="divider"></div>
+            <span class="preset-label">Quick weather</span>
+            <div class="presets" role="group" aria-label="Weather presets">
+              <button class="preset" type="button" data-preset="sunny" aria-pressed="true">☼ &nbsp;Sunny</button>
+              <button class="preset" type="button" data-preset="cloudy" aria-pressed="false">☁ &nbsp;Cloudy</button>
+              <button class="preset" type="button" data-preset="night" aria-pressed="false">☾ &nbsp;Night</button>
+            </div>
+            <div class="divider"></div>
+            <div class="sliders">
+              <div class="slider-row"><div class="label-row"><label class="field-label" for="sun">Sunlight</label><output class="field-value" id="sun-value" for="sun">800 <small>W/m²</small></output></div><input id="sun" type="range" min="0" max="1000" step="50" value="800" aria-label="Sunlight in watts per square meter"><div class="range-ends"><span>Dark</span><span>Full sun</span></div></div>
+              <div class="slider-row"><div class="label-row"><label class="field-label" for="ambient">Air temperature</label><output class="field-value" id="ambient-value" for="ambient">28 <small>°C</small></output></div><input id="ambient" type="range" min="5" max="45" step="1" value="28" aria-label="Air temperature in degrees Celsius"><div class="range-ends"><span>5 °C</span><span>45 °C</span></div></div>
+              <div class="slider-row"><div class="label-row"><label class="field-label" for="flow">Loop flow</label><output class="field-value" id="flow-value" for="flow">3.0 <small>L/min</small></output></div><input id="flow" type="range" min="0" max="6" step="0.5" value="3" aria-label="Heat-transfer loop flow in liters per minute"><div class="range-ends"><span>Off</span><span>6 L/min</span></div></div>
+              <div class="slider-row"><div class="label-row"><label class="field-label" for="demand">Hot-water use</label><output class="field-value" id="demand-value" for="demand">12 <small>L/h</small></output></div><input id="demand" type="range" min="0" max="30" step="1" value="12" aria-label="Hot water use in liters per hour"><div class="range-ends"><span>None</span><span>30 L/h</span></div></div>
+            </div>
+            <p class="control-note"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor"/><path d="M8 7v4M8 4.7v.2" stroke="currentColor" stroke-linecap="round" stroke-width="1.4"/></svg><span>Conditions stay constant as simulated time advances. This is not a weather forecast.</span></p>
+          </section>
+
+          <!-- System flow -->
+          <section class="card diagram" aria-labelledby="diagram-title">
+            <div class="diagram-head">
+              <div>
+                <div class="section-kicker">02 / System flow</div>
+                <h3 class="card-title" id="diagram-title">Follow the energy</h3>
+                <p class="card-subtitle">One collector · two energy streams</p>
+              </div>
+              <div class="live-badge"><i class="dot" id="clock-dot"></i><span id="run-label">SIMULATION PAUSED</span></div>
+            </div>
+            <div class="visual-wrap">
+              <svg id="schematic" viewBox="0 0 700 350" role="img" aria-labelledby="schematic-title schematic-desc">
+                <title id="schematic-title">Hybrid solar rooftop system</title><desc id="schematic-desc">Sunlight reaches a photovoltaic thermal collector. Electricity goes to the home, while a pumped closed fluid loop carries heat to a coil in the hot-water tank and returns to the collector. Hot water leaves the tank for the home.</desc>
+                <defs>
+                  <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e0e8df"/></pattern>
+                  <clipPath id="panelclip"><polygon points="65,149 251,149 232,236 46,236"/></clipPath>
+                  <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#68a062"/></marker>
+                  <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#d8863c"/></marker>
+                  <marker id="arrowCold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#5f96a3"/></marker>
+                </defs>
+                <rect x="9" y="7" width="682" height="330" rx="16" fill="url(#dots)"/>
+                <g id="sunGraphic"><circle cx="102" cy="71" r="20" fill="#f7df8f"/><circle cx="102" cy="71" r="28" fill="none" stroke="#f6e8b6" stroke-width="1.5"/><path d="M102 36v-7M102 113v-7M67 71h-7M144 71h-7M77 46l-5-5M132 101l-5-5M127 46l5-5M72 101l5-5" stroke="#c8a246" stroke-width="2" stroke-linecap="round"/></g>
+                <path d="M116 96 130 132M136 96l13 36" stroke="#d4b35c" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+                <text x="54" y="29" font-size="9" font-weight="800" letter-spacing="1.2" fill="#5e7361">SUNLIGHT</text><text x="54" y="124" id="sun-svg" font-size="10" font-weight="700" fill="#7d6732">800 W/m²</text>
+                <path id="electric-flow" d="M252 159 H281 V81 H527" fill="none" stroke="#6da268" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowGreen)"/>
+                <text x="310" y="66" font-size="9" font-weight="800" letter-spacing="1" fill="#567b57">ELECTRICITY TO HOME</text><text x="310" y="98" id="pv-svg" font-size="10" font-weight="700" fill="#4e7450">1.64 kW net</text>
+                <g transform="translate(536 39)"><path d="M0 35 37 4l37 31" fill="#f3f8ee" stroke="#9db89a" stroke-width="2" stroke-linejoin="round"/><path d="M8 31v37h58V31" fill="#f9fbf7" stroke="#9db89a" stroke-width="2"/><path d="M31 68V48h13v20M16 41h10v9H16M49 41h10v9H49" fill="none" stroke="#a8bca5" stroke-width="2"/><circle cx="37" cy="23" r="4" fill="#a8cf78"/></g><text x="573" y="126" text-anchor="middle" font-size="9" font-weight="800" letter-spacing="1" fill="#5e7563">HOME</text>
+                <path class="flow-warm" d="M239 196 H376 Q388 196 388 208 V218 H418" fill="none" stroke="#d8863c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowWarm)"/>
+                <text x="284" y="185" font-size="9" font-weight="800" letter-spacing=".8" fill="#9d6b3e">WARM FLUID</text>
+                <path class="flow-cold" d="M418 285 H386 Q376 285 376 296 V308 H303" fill="none" stroke="#5f96a3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowCold)"/>
+                <path class="flow-cold" d="M251 308 H36 Q24 308 24 296 V246 H46" fill="none" stroke="#5f96a3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowCold)"/>
+                <text x="142" y="325" font-size="9" font-weight="800" letter-spacing=".8" fill="#527681">COOL RETURN</text>
+                <path d="M32 243 H242 L262 257 H24 Z" fill="#e7ece5"/><polygon points="65,149 251,149 232,236 46,236" fill="#304e56" stroke="#263f45" stroke-width="3" stroke-linejoin="round"/>
+                <g clip-path="url(#panelclip)" stroke="#799198" stroke-width="1.2" opacity=".65"><path d="M35 176H265M35 204H265M98 142 78 241M139 142l-20 99M180 142l-20 99M221 142l-20 99"/></g>
+                <path d="M66 153H247" stroke="#9ab0ac" opacity=".6" stroke-width="2"/><text x="51" y="275" font-size="10" font-weight="800" letter-spacing=".8" fill="#3f5a49">PV–T COLLECTOR</text><text x="51" y="291" font-size="10" fill="#5c7060">12 m² shared aperture</text>
+                <g><rect x="418" y="143" width="108" height="165" rx="24" fill="#eef7f3" stroke="#a4c5b6" stroke-width="2"/><path d="M419 177 Q472 164 525 177V282Q525 308 501 308H443Q419 308 419 282Z" fill="#dfefed"/><ellipse cx="472" cy="165" rx="53" ry="20" fill="#f8fcf7" stroke="#a4c5b6" stroke-width="2"/>
+                  <path class="flow-warm" d="M418 218 H481 Q493 218 493 230 Q493 242 481 242 H443 Q431 242 431 254 Q431 266 443 266 H481 Q493 266 493 278 Q493 285 481 285 H418" fill="none" stroke="#d8863c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <text x="472" y="174" id="tank-svg" text-anchor="middle" font-size="16" font-weight="800" letter-spacing="-.4" fill="#345d50">35.0 °C</text><text x="472" y="199" text-anchor="middle" font-size="8" font-weight="700" letter-spacing=".7" fill="#5b776b">HEAT EXCHANGER</text>
+                </g>
+                <text x="472" y="331" text-anchor="middle" font-size="10" font-weight="800" letter-spacing=".8" fill="#4c665a">HOT-WATER TANK</text><text x="472" y="346" text-anchor="middle" font-size="9" fill="#5e7467">150 L · mixed storage</text>
+                <path id="tap-flow" d="M526 209 H600" stroke="#d98c4e" fill="none" stroke-width="3" marker-end="url(#arrowWarm)"/><text id="tap-label" x="541" y="195" font-size="9" font-weight="800" letter-spacing=".8" fill="#9d6b3e">TO TAPS</text><path d="M611 209h21v7h-13v7M624 209v-8m-5 0h10" fill="none" stroke="#9db19f" stroke-width="2" stroke-linecap="round"/>
+                <g id="pump-graphic"><circle cx="277" cy="308" r="23" fill="#f3f8ef" stroke="#a6c4a2" stroke-width="2"/><path d="M271 298v20l15-10z" fill="#6fa266"/></g><text x="277" y="344" text-anchor="middle" id="pump-svg" font-size="9" font-weight="800" letter-spacing=".8" fill="#516d54">PUMP ON</text>
+              </svg>
+              <svg id="mobile-schematic" class="mobile-schematic" viewBox="0 0 360 245" role="img" aria-labelledby="mobile-title mobile-desc">
+                <title id="mobile-title">PV-T collector, heat loop and tank</title><desc id="mobile-desc">The collector sends electricity to the home. A closed fluid loop carries heat through a tank coil and returns through the pump to the collector. The tank supplies the taps.</desc>
+                <defs>
+                  <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#68a062"/></marker>
+                  <marker id="m-warm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#d8863c"/></marker>
+                  <marker id="m-cold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#5f96a3"/></marker>
+                </defs>
+                <rect x="7" y="8" width="346" height="227" rx="13" fill="url(#dots)"/>
+                <g id="m-sunGraphic"><circle cx="36" cy="36" r="13" fill="#f6db83"/><circle cx="36" cy="36" r="19" fill="none" stroke="#f6e8b6" stroke-width="1.5"/></g>
+                <text x="62" y="31" font-size="10" font-weight="800" fill="#5e7361">SUNLIGHT</text><text x="62" y="46" id="m-sun-svg" font-size="11" font-weight="700" fill="#7d6732">800 W/m²</text>
+                <path id="m-electric-flow" d="M139 89 H161 V56 H267" fill="none" stroke="#6da268" stroke-width="3" stroke-linejoin="round" marker-end="url(#m-green)"/>
+                <text x="177" y="41" font-size="9" font-weight="800" fill="#567b57">TO HOME</text><text x="177" y="70" id="m-pv-svg" font-size="10" font-weight="700" fill="#4e7450">1.63 kW net</text>
+                <g transform="translate(273 33)"><path d="M0 18 18 3l18 15M4 16v20h28V16" fill="#f8fbf5" stroke="#9db89a" stroke-width="2" stroke-linejoin="round"/><path d="M15 36V24h7v12" fill="none" stroke="#9db89a" stroke-width="2"/></g>
+                <path class="flow-warm" d="M139 117 H216" fill="none" stroke="#d8863c" stroke-width="4" marker-end="url(#m-warm)"/><text x="155" y="106" font-size="9" font-weight="800" fill="#9d6b3e">WARM FLUID</text>
+                <path class="flow-cold" d="M216 160 H202 V196 H174" fill="none" stroke="#5f96a3" stroke-width="4" stroke-linejoin="round" marker-end="url(#m-cold)"/><path class="flow-cold" d="M138 196 H14 V142 H24" fill="none" stroke="#5f96a3" stroke-width="4" stroke-linejoin="round" marker-end="url(#m-cold)"/>
+                <polygon points="37,78 141,78 128,145 24,145" fill="#304e56" stroke="#263f45" stroke-width="2"/><path d="M33 101h104M28 123h104M67 79l-13 65M93 79l-13 65M119 79l-13 65" fill="none" stroke="#829ba0" stroke-width="1"/>
+                <text x="24" y="163" font-size="10" font-weight="800" fill="#3f5a49">PV–T COLLECTOR</text><text x="24" y="178" font-size="10" fill="#5c7060">12 m²</text>
+                <rect x="216" y="91" width="75" height="91" rx="16" fill="#e4f2ee" stroke="#a4c5b6" stroke-width="2"/><ellipse cx="253.5" cy="102" rx="36.5" ry="11" fill="#f8fcf7" stroke="#a4c5b6" stroke-width="2"/>
+                <text x="254" y="83" id="m-tank-svg" text-anchor="middle" font-size="11" font-weight="800" fill="#345d50">35.0 °C</text>
+                <path class="flow-warm" d="M216 117 H270 Q280 117 280 125 Q280 133 270 133 H238 Q230 133 230 141 Q230 149 238 149 H270 Q280 149 280 156 Q280 160 270 160 H216" fill="none" stroke="#d8863c" stroke-width="3.5" stroke-linecap="round"/>
+                <text x="254" y="199" text-anchor="middle" font-size="10" font-weight="800" fill="#4c665a">STORAGE TANK</text>
+                <path id="m-tap-flow" d="M291 121 H326" fill="none" stroke="#d98c4e" stroke-width="3" marker-end="url(#m-warm)"/><text id="m-tap-label" x="302" y="109" font-size="9" font-weight="800" fill="#9d6b3e">TAPS</text>
+                <g id="m-pump-graphic"><circle cx="156" cy="196" r="17" fill="#f3f8ef" stroke="#a6c4a2" stroke-width="2"/><path d="M151 188v16l12-8z" fill="#6fa266"/></g><text x="156" y="224" id="m-pump-svg" text-anchor="middle" font-size="10" font-weight="800" fill="#516d54">PUMP ON</text>
+              </svg>
+            </div>
+            <div class="diagram-footer">
+              <div><div class="clock-label">Simulated time</div><div class="clock-value" id="elapsed">00:00 <span>hh:mm</span></div></div>
+              <div class="clock-actions">
+                <button class="btn btn-primary" type="button" id="play">▶ &nbsp; Play</button>
+                <button class="btn" type="button" id="step">+ 10 min</button>
+                <button class="btn" type="button" id="hour">+ 1 hour</button>
+                <button class="btn btn-plain" type="button" id="reset">Reset</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Outputs -->
+          <section class="card outputs" aria-labelledby="outputs-title">
+            <div class="outputs-head"><div class="section-kicker">03 / Live outputs</div><h3 class="card-title" id="outputs-title">At these conditions</h3><p class="card-subtitle">Instantaneous model values</p></div>
+            <div class="metric"><div class="metric-top"><span class="metric-icon" aria-hidden="true">↗</span>Net electricity</div><div class="metric-number" id="electric-output">1.64 <span>kW</span></div><div class="metric-detail">PV output, less pump power</div></div>
+            <div class="metric"><div class="metric-top"><span class="metric-icon heat" aria-hidden="true">☼</span>Heat to tank</div><div class="metric-number" id="heat-output">4.36 <span>kW</span></div><div class="metric-detail">Recovered through the loop</div></div>
+            <div class="metric"><div class="metric-top"><span class="metric-icon water" aria-hidden="true">◔</span>Tank temperature</div><div class="metric-number" id="tank-output">35.0 <span>°C</span></div><div class="metric-detail">150 L of modeled storage</div></div>
+            <div class="pump-status" role="status" aria-live="polite"><div class="pump-top"><span>Circulation pump</span><span class="pump-pill" id="pump-pill">ON</span></div><p class="pump-reason" id="pump-reason">Heat recovery loop is active.</p></div>
+          </section>
+        </div>
+
+        <section class="card totals" aria-label="Cumulative simulated outputs">
+          <div class="totals-intro"><div class="section-kicker">Since reset</div><h3 class="card-title">Energy in motion</h3></div>
+          <div class="total"><div class="total-label">Net electricity</div><div class="total-value" id="electric-total">0.00 <span>kWh</span></div></div>
+          <div class="total"><div class="total-label">Heat captured</div><div class="total-value" id="heat-total">0.00 <span>kWh</span></div></div>
+          <div class="total"><div class="total-label">Heat to taps*</div><div class="total-value" id="tap-total">0.00 <span>kWh</span></div></div>
+          <div class="total"><div class="total-label">Water drawn</div><div class="total-value" id="water-total">0 <span>L</span></div></div>
+        </section>
+      </section>
+
+      <!-- How it works + Try the prototype -->
+      <div class="under-grid" id="how">
+        <section class="card explainer" aria-labelledby="how-title">
+          <div class="lower-head"><div><div class="section-kicker">02 / The idea</div><h2 id="how-title">A little more from the same roof.</h2></div></div>
+          <div class="steps">
+            <div><span class="step-no">01</span><h3>Make electricity</h3><p>The photovoltaic face converts part of the sunlight into electricity for the home.</p></div>
+            <div><span class="step-no">02</span><h3>Recover heat</h3><p>A pump circulates a separate fluid behind the panels and through a tank heat exchanger.</p></div>
+            <div><span class="step-no">03</span><h3>Store for later</h3><p>Heat passes into the tank water without mixing the two fluids. The home draws water as needed.</p></div>
+          </div>
+        </section>
+        <section class="card try-card" aria-labelledby="try-title">
+          <div class="lower-head"><div><div class="section-kicker">Try the prototype</div><h2 id="try-title">Three things to explore.</h2></div></div>
+          <ol class="try-list">
+            <li>Choose <strong>Night</strong>. Both solar outputs fall to zero; stored hot water remains.</li>
+            <li>Press <strong>+ 1 hour</strong> with hot-water use above zero. The tank cools as water is drawn.</li>
+            <li>Choose <strong>Sunny</strong>, move <strong>Loop flow</strong> to zero, then restore it. Watch the pump and heat output change while PV still produces electricity.</li>
+          </ol>
+        </section>
+      </div>
+
+      <!-- Prototype status -->
+      <section class="section-block" id="status" aria-labelledby="status-title">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">03 / Prototype status</div>
+            <h2 id="status-title">A concept you can explore, not a product you can buy.</h2>
+            <p>Sunloop is at the concept and simulation stage. The interactive model tests the logic of the idea before any hardware is built.</p>
+          </div>
+        </div>
+        <ol class="roadmap">
+          <li class="roadmap-item is-done"><span class="roadmap-no">01</span><strong>Empathise</strong><small>Stakeholder analysis &amp; field visit</small><span class="roadmap-tag">Done</span></li>
+          <li class="roadmap-item is-done"><span class="roadmap-no">02</span><strong>Define</strong><small>Root cause, HMW &amp; design targets</small><span class="roadmap-tag">Done</span></li>
+          <li class="roadmap-item is-current"><span class="roadmap-no">03</span><strong>Concept simulation</strong><small>This interactive PV–T model</small><span class="roadmap-tag">Current</span></li>
+          <li class="roadmap-item"><span class="roadmap-no">04</span><strong>Physical prototype</strong><small>Build a working collector &amp; loop</small><span class="roadmap-tag">Next step</span></li>
+          <li class="roadmap-item"><span class="roadmap-no">05</span><strong>Testing &amp; validation</strong><small>Measured performance with users</small><span class="roadmap-tag">Planned</span></li>
+        </ol>
+        <div class="status-cards">
+          <article class="card status-card">
+            <div class="section-kicker">What the simulator shows</div>
+            <ul>
+              <li>How one shared aperture can generate electricity and recover heat at the same time.</li>
+              <li>Why a closed fluid loop and heat exchanger keep the collector fluid separate from tap water.</li>
+              <li>How pump switching, tank storage and hot-water draw interact over simulated time.</li>
+            </ul>
+          </article>
+          <article class="card status-card status-card--limit">
+            <div class="section-kicker">What it does not establish</div>
+            <ul>
+              <li>Installed cost, payback or real-world efficiency — the coefficients are assumed.</li>
+              <li>Safety, durability, weather behaviour or suitability for an actual rooftop.</li>
+              <li>Measured performance of a built device: <strong>no hardware prototype exists yet.</strong></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- SIP story / research -->
+      <section class="section-block" id="story" aria-labelledby="story-title">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">04 / The SIP story</div>
+            <h2 id="story-title">Why we proposed Sunloop.</h2>
+            <p>Team Tech CodeX developed this concept through the Social Innovation Program (SIP Lite), from empathising with homeowners and installers to defining the problem.</p>
+          </div>
+        </div>
+
+        <div class="problem-grid">
+          <article class="card problem-card">
+            <div class="section-kicker">The problem</div>
+            <h3>Two systems, one small roof.</h3>
+            <p>India’s residential construction market is expanding to <strong>USD 264 billion</strong>. In high-density cities like Pune — where <strong>92,341 homes</strong> were sold recently — multi-family buildings dominate and rooftop space is at a premium.</p>
+            <p>Installing solar PV and solar thermal separately duplicates mounting structures, cabling and plumbing, pushing upfront costs up by <strong>20–30%</strong>. Homeowners often end up choosing between clean electricity and solar hot water.</p>
+            <div class="stat-row">
+              <div><strong>20–30%</strong><span>higher upfront cost for two separate systems</span></div>
+              <div><strong>35–40%</strong><span>more roof space than a combined unit (HMW estimate)</span></div>
+            </div>
+          </article>
+
+          <article class="card problem-card problem-card--define">
+            <div class="section-kicker">Root cause &amp; How Might We</div>
+            <blockquote>“The lack of effective integration of solar photovoltaic and solar thermal technologies into one compact and cost-effective system.”</blockquote>
+            <blockquote class="hmw">“How might we help residential rooftop homeowners switch from two separate solar systems to one compact rooftop setup that takes care of both electricity and hot water?”</blockquote>
+            <p class="targets-title">Design targets <span>· to be validated through prototyping</span></p>
+            <div class="target-list">
+              <div><strong>≤10%</strong><span>space &amp; cost gap vs a single system</span></div>
+              <div><strong>≥70%</strong><span>of daily hot-water needs</span></div>
+              <div><strong>≥50%</strong><span>of daytime electricity needs</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Field visit -->
+        <section class="card field" aria-labelledby="field-title">
+          <div class="field-info">
+            <div class="section-kicker">Field visit · 22 November 2026</div>
+            <h3 id="field-title">Learning from the people who install solar.</h3>
+            <p>We visited CAD Solar Systems in Balmatta to see how the problem shows up on the ground and to gather suggestions for the project.</p>
+            <dl class="field-meta">
+              <div><dt>Location</dt><dd>CAD Solar Systems, Balmatta</dd></div>
+              <div><dt>Key stakeholder</dt><dd>K. Dinesh Rao, Managing Director</dd></div>
+              <div><dt>Purpose</dt><dd>Understand industry perspectives and gather suggestions</dd></div>
+            </dl>
+          </div>
+          <div class="field-gallery">
+            <figure><img src="assets/images/field-visit-team.jpg" alt="The Tech CodeX team with K. Dinesh Rao at CAD Solar Systems" width="1280" height="576" loading="lazy"><figcaption>With K. Dinesh Rao, Managing Director, CAD Solar Systems</figcaption></figure>
+            <figure><img src="assets/images/cad-solar-office.jpg" alt="The CAD Solar Systems office building in Balmatta" width="1537" height="872" loading="lazy"><figcaption>CAD Solar Systems, Balmatta</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- Stakeholders -->
+        <section class="stakeholders" aria-labelledby="stakeholders-title">
+          <div class="stakeholders-head">
+            <div><div class="section-kicker">Stakeholder map</div><h3 id="stakeholders-title">Eight voices. Four ways to engage.</h3></div>
+            <p>Each stakeholder was mapped by power and interest to decide how to involve them as the project moves toward a physical prototype.</p>
+          </div>
+          <ul class="matrix" aria-label="Stakeholders grouped by power and interest">
+            <li class="matrix-cell matrix-cell--manage">
+              <div class="matrix-cell-head"><h4>Manage closely</h4><span>High power · High interest</span></div>
+              <ul><li><strong>K. Dinesh Rao</strong><span>Managing Director, CAD Solar Systems</span></li><li><strong>Ronald Isaac Gomes</strong><span>Managing Director, Sunray Products</span></li><li><strong>Kumble Narasimha Prabhu</strong><span>Founder, Kumble Solar Energy Solutions</span></li><li><strong>Vishwanth K. K.</strong><span>Managing Director, Sunshine Solar Solutions</span></li></ul>
+            </li>
+            <li class="matrix-cell matrix-cell--satisfied">
+              <div class="matrix-cell-head"><h4>Keep satisfied</h4><span>High power · Lower interest</span></div>
+              <ul><li><strong>Shri K. Harish Kumar</strong><span>Chairman, MESCOM</span></li><li><strong>Dr. S. S. Injaganeri</strong><span>Principal, Sahyadri College of Engineering &amp; Management</span></li></ul>
+            </li>
+            <li class="matrix-cell matrix-cell--informed">
+              <div class="matrix-cell-head"><h4>Keep informed</h4><span>Lower power · High interest</span></div>
+              <ul><li><strong>Dheeraj Amin</strong><span>Secretary, Northern Sky City Apartment</span></li></ul>
+            </li>
+            <li class="matrix-cell matrix-cell--monitor">
+              <div class="matrix-cell-head"><h4>Monitor</h4><span>Lower power · Lower interest</span></div>
+              <ul><li><strong>Mr. Rajesh</strong><span>Homeowner, private house</span></li></ul>
+            </li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- SDG 7 -->
+      <section class="section-block" id="sdg" aria-labelledby="sdg-title">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">05 / SDG alignment</div>
+            <h2 id="sdg-title">Affordable and clean energy, on one roof.</h2>
+            <p>Tech CodeX maps to UN Sustainable Development Goal 7: ensuring access to affordable, reliable, sustainable and modern energy for all.</p>
+          </div>
+          <div class="sdg-badge" aria-hidden="true"><strong>7</strong><span>AFFORDABLE &amp; CLEAN ENERGY</span></div>
+        </div>
+        <div class="sdg-cards">
+          <article class="card sdg-card">
+            <div class="card-title-row"><span class="pill">Target 7.2</span><span class="sdg-icon" aria-hidden="true">☼</span></div>
+            <h3>More renewable energy in the mix</h3>
+            <p class="sdg-official"><span>UN target</span>Increase substantially the share of renewable energy in the global energy mix.</p>
+            <p class="sdg-project"><span>How Sunloop contributes</span>One concept system produces both heat and electricity, encouraging wider use of renewable energy.</p>
+            <p class="sdg-indicator">Indicator 7.2.1 · Renewable energy share in final energy consumption</p>
+          </article>
+          <article class="card sdg-card">
+            <div class="card-title-row"><span class="pill">Target 7.3</span><span class="sdg-icon" aria-hidden="true">↗</span></div>
+            <h3>Twice the rate of efficiency gains</h3>
+            <p class="sdg-official"><span>UN target</span>Double the global rate of improvement in energy efficiency.</p>
+            <p class="sdg-project"><span>How Sunloop contributes</span>Producing heat and electricity together reduces the need for two separate systems and improves overall energy efficiency.</p>
+            <p class="sdg-indicator">Indicator 7.3.1 · Energy intensity</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section class="section-block" id="team" aria-labelledby="team-title">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">06 / The team</div>
+            <h2 id="team-title">The people behind Tech CodeX.</h2>
+            <p>A Semester 1 design-thinking project from Sahyadri College of Engineering &amp; Management (Autonomous).</p>
+          </div>
+        </div>
+        <ul class="team-grid">
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">AS</span><span><strong>Adiksh Shetty</strong><small>Team member</small></span></li>
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">AH</span><span><strong>Anshika H</strong><small>Team member</small></span></li>
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">AT</span><span><strong>Arpita Arun Tamse</strong><small>Team member</small></span></li>
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">AP</span><span><strong>Aryan Pai</strong><small>Team member</small></span></li>
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">RP</span><span><strong>Rakshita Shankar Palankar</strong><small>Team member</small></span></li>
+          <li class="card team-card"><span class="team-avatar" aria-hidden="true">SN</span><span><strong>Siddharth Satish Nagekar</strong><small>Team member</small></span></li>
+        </ul>
+        <div class="card team-meta">
+          <div><span class="meta-label">Institution</span><strong>Sahyadri College of Engineering &amp; Management (Autonomous)</strong></div>
+          <div><span class="meta-label">Department &amp; semester</span><strong>CI · Semester 1</strong></div>
+          <div><span class="meta-label">Mentors / facilitators</span><strong>Shreyas K M · Sushma Mendon · Nandesh</strong></div>
+        </div>
+      </section>
+
+      <!-- Report CTA -->
+      <section class="card report-cta" aria-labelledby="report-title">
+        <div>
+          <div class="section-kicker">The full SIP report</div>
+          <h2 id="report-title">Want to go deeper? Read the 13-page report.</h2>
+          <p>Stakeholder profiles, field notes, fishbone analysis, SDG mapping, and the complete design-thinking journey of Team Tech CodeX.</p>
+        </div>
+        <a class="btn btn-primary btn-large" href="assets/docs/Tech_CodeX_FinalReport.pdf" target="_blank" rel="noopener">Open project report <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <!-- Model assumptions -->
+      <details class="card notes" id="model-notes">
+        <summary>Model assumptions, limits &amp; sources</summary>
+        <div class="note-content">
+          <p><strong>The SIP problem:</strong> Residential rooftops may need separate systems for electricity and hot water, adding roof-space and system complexity. <strong>Proposed concept:</strong> one photovoltaic–thermal (PV-T) collector with a closed-loop heat exchanger and storage tank. This prototype explores the mechanism; it does not establish installed cost, savings, suitability or actual performance.</p>
+          <p><strong>Fixed illustrative setup:</strong> 12 m² of PV-T aperture, a 150 L well-mixed tank initially at 35 °C, 20 °C incoming water and a 60 °C modeled tank cap. Pump draw is 45 W when on. The pump is switched off in this simplified model below 150 W/m² sunlight, at zero flow, when no useful heat is predicted, or at the tank cap. After reaching 60 °C it stays off until the tank cools to 55 °C. These are teaching assumptions, not safety controls.</p>
+          <p><strong>Calculation:</strong> PV output uses an assumed 19% reference efficiency at 25 °C and a −0.4%/°C temperature coefficient. Cell temperature is approximated as air temperature + 0.03 × sunlight, with up to 8 °C cooling when the loop runs. Heat to the tank is modeled as area × max(0, 0.48 × sunlight − 3 × max(tank temperature − air temperature, 0)) × min(flow/3, 1), converted from W to kW. The coefficients are illustrative, not measured data.</p>
+          <p><strong>Time step:</strong> 10-minute increments account for a 2 W/°C tank heat-loss coefficient, water draw and replacement, the heat transferred to storage, and net PV energy. Conditions remain fixed until you change them. kW is power now; kWh is energy accumulated over time. *Heat to taps is above the 20 °C inlet reference and can include heat already in the initially warm tank.</p>
+          <p><strong>Not modeled:</strong> variable weather, realistic component specifications, inverter losses, tank stratification, backup heating, pipes, pressure, freeze protection and anti-scald controls. A physical installation requires professional engineering and appropriate safety equipment. The model is educational, not a design or financial assessment.</p>
+          <p><strong>Background:</strong> <a href="https://www.energy.gov/cmei/systems/request-information-technology-and-market-potential-photovoltaic-thermal-pvt-systems" target="_blank" rel="noopener noreferrer">U.S. Department of Energy — photovoltaic-thermal systems</a>; <a href="https://www.pnnl.gov/projects/om-best-practices/solar-water-heating-systems" target="_blank" rel="noopener noreferrer">Pacific Northwest National Laboratory — solar water heating systems</a>. The numerical coefficients above are assumed for this demo, not values quoted from those sources.</p>
+        </div>
+      </details>
+
+      <footer class="page-foot">
+        <span>Sunloop · Team Tech CodeX · Social Innovation Program (SIP Lite)</span>
+        <span>Interactive concept simulation · no physical prototype built · illustrative model, not measured data or engineering advice.</span>
+      </footer>
+    </div>
+  </main>
+
+  <script src="js/simulator.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
